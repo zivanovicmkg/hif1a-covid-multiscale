@@ -1,0 +1,7 @@
+contrast,tissue,type,n_pos,n_neg,samples_before,samples_after,pooling_eligible
+"C1  GSE157103 ICU vs NonICU, COVID only",blood,severity within COVID+,49,48,97,97,True
+"C2  GSE212861 SDRA vs non-SDRA, earliest sample",blood,severity within COVID+,19,43,93,62,True
+"C3  GSE300696 Severe-Critical vs Mild-Moderate, earliest visit",blood,severity within COVID+,10,41,346,51,True
+N1  GSE152075 COVID vs Control,nasopharyngeal swab,infection status,430,54,484,484,False
+N2  GSE171110 Severe vs Healthy,blood,infection status,44,10,54,54,False
+N3  GSE300696 Hospitalized vs Convalescent,blood,acute vs recovered,61,149,346,210,False

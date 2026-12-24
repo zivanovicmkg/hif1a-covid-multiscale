@@ -1,0 +1,55 @@
+Sample_title	Sample_geo_accession	Sample_source_name_ch1	Sample_organism_ch1	char.status	Sample_description
+507-V Healthy	GSM5218990	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+1189-V Healthy	GSM5218991	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+1406-V Healthy	GSM5218992	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+1918-V Healthy	GSM5218993	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+1951-V Healthy	GSM5218994	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+1995-V Healthy	GSM5218995	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+2064-V Healthy	GSM5218996	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+3054-V Healthy	GSM5218997	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+3136-V Healthy	GSM5218998	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+3538-V Healthy	GSM5218999	Blood	Homo sapiens	Healthy	Data_RNAseq_raw_counts_geo.csv
+1-C Severe Covid-19	GSM5219000	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+9-C Severe Covid-19	GSM5219001	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+12-C Severe Covid-19	GSM5219002	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+18-C Severe Covid-19	GSM5219003	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+19-C Severe Covid-19	GSM5219004	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+21-C Severe Covid-19	GSM5219005	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+24-C Severe Covid-19	GSM5219006	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+25-C Severe Covid-19	GSM5219007	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+26-C Severe Covid-19	GSM5219008	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+28-C Severe Covid-19	GSM5219009	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+29-C Severe Covid-19	GSM5219010	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+30-C Severe Covid-19	GSM5219011	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+32-C Severe Covid-19	GSM5219012	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+33-C Severe Covid-19	GSM5219013	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+34-C Severe Covid-19	GSM5219014	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+36-C Severe Covid-19	GSM5219015	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+37-C Severe Covid-19	GSM5219016	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+38-C Severe Covid-19	GSM5219017	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+41-C Severe Covid-19	GSM5219018	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+42-C Severe Covid-19	GSM5219019	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+43-C Severe Covid-19	GSM5219020	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+56 Severe Covid-19	GSM5219021	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+58 Severe Covid-19	GSM5219022	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+62 Severe Covid-19	GSM5219023	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+65 Severe Covid-19	GSM5219024	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+66 Severe Covid-19	GSM5219025	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+67 Severe Covid-19	GSM5219026	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+69 Severe Covid-19	GSM5219027	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+70 Severe Covid-19	GSM5219028	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+71 Severe Covid-19	GSM5219029	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+72 Severe Covid-19	GSM5219030	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+73 Severe Covid-19	GSM5219031	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+74 Severe Covid-19	GSM5219032	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+77 Severe Covid-19	GSM5219033	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+81 Severe Covid-19	GSM5219034	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+82 Severe Covid-19	GSM5219035	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+83 Severe Covid-19	GSM5219036	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+84 Severe Covid-19	GSM5219037	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+85 Severe Covid-19	GSM5219038	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+87 Severe Covid-19	GSM5219039	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+91 Severe Covid-19	GSM5219040	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+92 Severe Covid-19	GSM5219041	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+95 Severe Covid-19	GSM5219042	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv
+101 Severe Covid-19	GSM5219043	Blood	Homo sapiens	Severe Covid-19	Data_RNAseq_raw_counts_geo.csv

@@ -100,3 +100,4 @@ scale_d_kragujevac/data/*.xlsx
 
 # Models that contain trained patient-level info (only public-trained ones kept)
 # scale_d_kragujevac/models/local_*.pkl  # uncomment if needed
+revision/scale_b/counts/counts_*.tsv

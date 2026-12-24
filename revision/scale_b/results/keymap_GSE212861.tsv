@@ -1,0 +1,94 @@
+GSM	expr_col	title	desc	tissue	disease_state	time	batch
+GSM6559721	1D0	1D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	2
+GSM6559722	4_D0	4_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	7
+GSM6559723	4_D7	4_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	7
+GSM6559724	5_D0	5_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	4
+GSM6559725	5_D7	5_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	4
+GSM6559726	6_D0	6_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	3
+GSM6559727	6_D7	6_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	3
+GSM6559728	7_D0	7_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	5
+GSM6559729	7_D7	7_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	5
+GSM6559730	9_D0	9_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	5
+GSM6559731	11_D0	11_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	5
+GSM6559732	12D0	12D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	1
+GSM6559733	13_D0	13_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	3
+GSM6559734	14_D0	14_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	4
+GSM6559735	14_D7	14_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	4
+GSM6559736	15_D0	15_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	4
+GSM6559737	15_D7	15_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	4
+GSM6559738	16_D0	16_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	9
+GSM6559739	17_D0	17_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	4
+GSM6559740	18_D0	18_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	6
+GSM6559741	18_D7	18_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	6
+GSM6559742	20_D0	20_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	5
+GSM6559743	21_D0	21_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	7
+GSM6559744	21_D7	21_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	7
+GSM6559745	22_D7	22_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	7
+GSM6559746	22_DO	22_DO	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	7
+GSM6559747	23_D0	23_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	4
+GSM6559748	24_D0	24_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	5
+GSM6559749	25D0	25D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	1
+GSM6559750	25D7	25D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	1
+GSM6559751	26_D0	26_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	7
+GSM6559752	26_D7	26_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	7
+GSM6559753	28_D0	28_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	3
+GSM6559754	28_D7	28_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	3
+GSM6559755	29_D0	29_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	4
+GSM6559756	29_D7	29_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	4
+GSM6559757	30_D0	30_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	6
+GSM6559758	30_D7	30_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	6
+GSM6559759	32D0	32D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	2
+GSM6559760	33D0	33D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	2
+GSM6559761	33D7	33D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	2
+GSM6559762	34_D0	34_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	7
+GSM6559763	34_D7	34_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	7
+GSM6559764	35_D0	35_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	3
+GSM6559765	36_D0	36_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	7
+GSM6559766	36_D7	36_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	7
+GSM6559767	37_D0	37_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	6
+GSM6559768	38_D0	38_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	4
+GSM6559769	39_D0	39_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	9
+GSM6559770	40D0	40D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	2
+GSM6559771	41_D0	41_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	7
+GSM6559772	41_D7	41_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	7
+GSM6559773	42_D0	42_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	3
+GSM6559774	44_D0	44_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	7
+GSM6559775	44_D7	44_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	7
+GSM6559776	45D0	45D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	1
+GSM6559777	46_D0	46_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	7
+GSM6559778	46_D7	46_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	7
+GSM6559779	47_D0	47_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	4
+GSM6559780	47_D7	47_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	4
+GSM6559781	48_D0	48_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	6
+GSM6559782	49_D0	49_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	9
+GSM6559783	50_D0	50_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	5
+GSM6559784	51_D0	51_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	6
+GSM6559785	52_D0	52_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	4
+GSM6559786	52_D7	52_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	4
+GSM6559787	53_D0	53_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	5
+GSM6559788	55_D0	55_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	6
+GSM6559789	56_D0	56_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	7
+GSM6559790	56_D7	56_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	7
+GSM6559791	57_D0	57_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	4
+GSM6559792	57_D7	57_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	4
+GSM6559793	58_D0	58_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	5
+GSM6559794	58_D7	58_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	5
+GSM6559795	59_D0	59_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	9
+GSM6559796	59_D7	59_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	9
+GSM6559797	61_D7	61_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	11
+GSM6559798	61_DO	61_DO	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	11
+GSM6559799	62_D0	62_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	15
+GSM6559800	63_D0	63_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	12
+GSM6559801	63_D7	63_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	12
+GSM6559802	65_D0	65_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	10
+GSM6559803	65_D7	65_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	10
+GSM6559804	66_D0	66_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	17
+GSM6559805	67_D0	67_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	14
+GSM6559806	68_D0	68_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	20
+GSM6559807	68_D7	68_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	20
+GSM6559808	69_D0	69_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 at day 0	peripheral blood	Covid19	D0	14
+GSM6559809	69_D7	69_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19	peripheral blood	Covid19	D7	14
+GSM6559810	70_D0	70_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	12
+GSM6559811	70_D7	70_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	12
+GSM6559812	71_D0	71_D0	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 0	peripheral blood	Covid19_SDRA	D0	15
+GSM6559813	71_D7	71_D7	Total RNA from peripheral blood from adult patients with a positive RT-PCR for SARS-CoV-2 and COVID-19 and SDRA at day 7	peripheral blood	Covid19_SDRA	D7	15

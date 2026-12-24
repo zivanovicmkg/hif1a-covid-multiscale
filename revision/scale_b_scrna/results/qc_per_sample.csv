@@ -1,0 +1,7 @@
+sample,condition,group,hashtag_features,barcodes_raw,umi_median_all_barcodes,cells_min200genes,umi_median_min200,cells_final,genes_final,umi_median_final,umi_q1_final,umi_q3_final,genes_median_final,mt_median_final
+S2646,Healthy,NA,46,680341,0.0,3007,429.0,3007,13016,428.0,332.0,1440.5,282.0,0.45
+S2706,COVID,Weaned,0,317058,1.0,802,744.5,801,12258,740.0,337.0,2835.0,421.0,0.65
+S2708,COVID,Weaned,0,510206,1.0,7062,1152.0,7057,15240,1152.0,881.0,1499.0,558.0,2.35
+S2753,COVID,NonWeaned,0,262491,1.0,1163,368.0,1163,8845,366.0,328.0,435.0,233.0,0.22
+S2765,COVID,NonWeaned,0,331553,1.0,2325,387.0,2325,10959,386.0,339.0,468.0,240.0,0.0
+S3116,COVID,NonWeaned,0,345628,1.0,11421,608.0,11420,15634,608.0,481.0,812.0,302.0,0.0

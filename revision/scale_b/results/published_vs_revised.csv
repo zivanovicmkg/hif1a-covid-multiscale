@@ -1,0 +1,51 @@
+cohort,comparison,gene,revised_contrast,published_measure,revised_measure,published_d,revised_g,ci_lo,ci_hi,note,delta,sign_flip
+GSE152075,COVID vs Control,HIF1A,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.116,0.349,0.065,0.632,,0.233,False
+GSE152075,COVID vs Control,VEGFA,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.365,-0.219,-0.501,0.064,,0.146,False
+GSE152075,COVID vs Control,SLC2A1,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.817,-0.917,-1.206,-0.629,,-0.1,False
+GSE152075,COVID vs Control,LDHA,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.273,0.738,0.451,1.024,,0.465,False
+GSE152075,COVID vs Control,PDK1,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.046,0.114,-0.169,0.396,,0.068,False
+GSE152075,COVID vs Control,IL6,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.313,,,,removed by expression filter,,False
+GSE152075,COVID vs Control,TNF,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.168,0.079,-0.204,0.362,,0.247,True
+GSE152075,COVID vs Control,CXCL8,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.004,-0.369,-0.652,-0.085,,-0.373,True
+GSE152075,COVID vs Control,STAT3,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.291,0.079,-0.204,0.361,,0.37,True
+GSE152075,COVID vs Control,MMP9,N1_GSE152075_infection,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.046,,,,removed by expression filter,,False
+GSE157103,ICU vs NonICU,HIF1A,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.292,0.485,0.09,0.879,,0.193,False
+GSE157103,ICU vs NonICU,VEGFA,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.052,0.241,-0.15,0.631,,0.293,True
+GSE157103,ICU vs NonICU,SLC2A1,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.657,1.237,0.812,1.662,,0.58,False
+GSE157103,ICU vs NonICU,LDHA,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.558,1.318,0.888,1.748,,0.76,False
+GSE157103,ICU vs NonICU,PDK1,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.236,0.335,-0.057,0.727,,0.571,True
+GSE157103,ICU vs NonICU,IL6,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.118,,,,removed by expression filter,,False
+GSE157103,ICU vs NonICU,TNF,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.653,-0.821,-1.226,-0.416,,-0.168,False
+GSE157103,ICU vs NonICU,CXCL8,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.352,-0.449,-0.843,-0.055,,-0.097,False
+GSE157103,ICU vs NonICU,STAT3,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.344,0.849,0.443,1.256,,0.505,False
+GSE157103,ICU vs NonICU,MMP9,C1_GSE157103_ICU,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.443,1.122,0.703,1.541,,0.679,False
+GSE171110,Severe vs Healthy,HIF1A,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.644,0.773,0.081,1.466,,0.129,False
+GSE171110,Severe vs Healthy,VEGFA,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.667,0.845,0.15,1.54,,0.178,False
+GSE171110,Severe vs Healthy,SLC2A1,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.133,-0.066,-0.743,0.611,,-0.199,True
+GSE171110,Severe vs Healthy,LDHA,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",1.505,2.071,1.29,2.852,,0.566,False
+GSE171110,Severe vs Healthy,PDK1,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.709,0.813,0.119,1.506,,0.104,False
+GSE171110,Severe vs Healthy,IL6,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.289,-0.008,-0.684,0.669,,-0.297,True
+GSE171110,Severe vs Healthy,TNF,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.081,-0.205,-0.882,0.473,,-0.124,False
+GSE171110,Severe vs Healthy,CXCL8,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-2.005,-1.724,-2.475,-0.973,,0.281,False
+GSE171110,Severe vs Healthy,STAT3,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",1.284,1.828,1.068,2.587,,0.544,False
+GSE171110,Severe vs Healthy,MMP9,N2_GSE171110_severe,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.856,2.197,1.404,2.991,,1.341,False
+GSE212861,Covid19_SDRA vs Covid19,HIF1A,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.733,1.09,0.518,1.661,,0.357,False
+GSE212861,Covid19_SDRA vs Covid19,VEGFA,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.157,0.153,-0.384,0.691,,-0.004,False
+GSE212861,Covid19_SDRA vs Covid19,SLC2A1,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.131,0.765,0.211,1.319,,0.634,False
+GSE212861,Covid19_SDRA vs Covid19,LDHA,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.871,1.105,0.532,1.677,,0.234,False
+GSE212861,Covid19_SDRA vs Covid19,PDK1,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.244,0.46,-0.083,1.003,,0.216,False
+GSE212861,Covid19_SDRA vs Covid19,IL6,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.017,,,,removed by expression filter,,False
+GSE212861,Covid19_SDRA vs Covid19,TNF,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.605,-0.64,-1.189,-0.091,,-0.035,False
+GSE212861,Covid19_SDRA vs Covid19,CXCL8,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",-0.208,-0.527,-1.072,0.018,,-0.319,False
+GSE212861,Covid19_SDRA vs Covid19,STAT3,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.799,1.035,0.467,1.603,,0.236,False
+GSE212861,Covid19_SDRA vs Covid19,MMP9,C2_GSE212861_SDRA,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.725,0.913,0.352,1.474,,0.188,False
+GSE300696,Hospitalized vs Convalescent,HIF1A,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.189,-0.318,-0.617,-0.019,,-0.507,True
+GSE300696,Hospitalized vs Convalescent,VEGFA,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.525,0.604,0.301,0.906,,0.079,False
+GSE300696,Hospitalized vs Convalescent,SLC2A1,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.365,0.055,-0.242,0.352,,-0.31,False
+GSE300696,Hospitalized vs Convalescent,LDHA,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.61,1.397,1.071,1.723,,0.787,False
+GSE300696,Hospitalized vs Convalescent,PDK1,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.353,-0.631,-0.935,-0.328,,-0.984,True
+GSE300696,Hospitalized vs Convalescent,IL6,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.14,,,,removed by expression filter,,False
+GSE300696,Hospitalized vs Convalescent,TNF,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.561,0.909,0.6,1.219,,0.348,False
+GSE300696,Hospitalized vs Convalescent,CXCL8,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.169,-0.375,-0.674,-0.075,,-0.544,True
+GSE300696,Hospitalized vs Convalescent,STAT3,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.421,0.426,0.126,0.726,,0.005,False
+GSE300696,Hospitalized vs Convalescent,MMP9,N3_GSE300696_hosp_conv,"Cohen d, raw counts, all samples","Hedges g, TMM log2-CPM, one sample per patient",0.478,1.131,0.814,1.447,,0.653,False

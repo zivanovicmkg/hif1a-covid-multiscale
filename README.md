@@ -1,5 +1,9 @@
 # HIF1A-COVID Multi-scale Analysis
 
+## Version 1.1.0 (revision, December 2026)
+
+This version supersedes v1.0.0. All analyses reported in the revised manuscript are in `revision/`. In v1.0.0, expression values of GSE157103 and GSE300696 were matched to clinical labels by row position and the gene panel was analysed as raw counts; both errors are corrected here (see `revision/scale_b/results/published_vs_revised.csv`). The single-cell claims of v1.0.0 (neutrophil cluster 2, S100A8/A9) are withdrawn (see `revision/scale_b_scrna/`). Code and results outside `revision/` are kept for the record and are superseded.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20594498.svg)](https://doi.org/10.5281/zenodo.20594498)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)

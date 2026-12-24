@@ -1,0 +1,19 @@
+"contrast","set","NGenes","Direction","PValue","FDR","FDR_est_cor"
+"C1","Hypoxia, full",152,"Up",5.74e-05,0.00143,0.596
+"C1","minus TNF set",126,"Up",0.00104,0.0179,0.596
+"C1","minus IL-6 set",149,"Up",4.93e-05,0.00123,0.596
+"C1","minus Inflammatory set",145,"Up",5.08e-05,0.00127,0.57
+"C1","minus all three",121,"Up",0.00105,0.0179,0.478
+"C1","minus all three and panel",118,"Up",0.00234,0.0234,0.596
+"C2","Hypoxia, full",168,"Up",0.000832,0.00439,0.652
+"C2","minus TNF set",142,"Up",0.0164,0.0512,0.652
+"C2","minus IL-6 set",165,"Up",0.000768,0.00427,0.652
+"C2","minus Inflammatory set",160,"Up",0.00131,0.00597,0.652
+"C2","minus all three",136,"Up",0.0182,0.0569,0.652
+"C2","minus all three and panel",133,"Up",0.0277,0.0814,0.696
+"C3","Hypoxia, full",158,"Up",0.00106,0.00664,0.668
+"C3","minus TNF set",132,"Up",0.0342,0.09,0.668
+"C3","minus IL-6 set",155,"Up",0.00154,0.00913,0.668
+"C3","minus Inflammatory set",151,"Up",0.00258,0.0143,0.668
+"C3","minus all three",127,"Up",0.048,0.0999,0.668
+"C3","minus all three and panel",124,"Up",0.0627,0.125,0.668

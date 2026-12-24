@@ -1,0 +1,10 @@
+category,candidates,present,detected_1pct,detected_5pct,usable
+immature_granule,17,2,2,2,False
+mature,13,13,13,12,True
+activation_inflamm,16,11,11,5,True
+interferon,13,13,13,13,True
+suppressive_ldn,6,4,3,3,True
+antigen_present,4,4,4,4,True
+proliferation,4,2,1,0,False
+hypoxia_panel,10,7,7,6,True
+contaminants,13,10,10,8,True

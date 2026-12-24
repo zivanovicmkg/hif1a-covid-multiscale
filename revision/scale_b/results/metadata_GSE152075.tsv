@@ -1,0 +1,485 @@
+Sample_title	Sample_geo_accession	Sample_source_name_ch1	Sample_organism_ch1	char.sars-cov-2 positivity	char.n1_ct	char.age	char.gender	char.sequencing_batch
+POS_001	GSM4602241	Nasopharyngeal Swab	Homo sapiens	pos	18.88	64	M	I
+POS_002	GSM4602242	Nasopharyngeal Swab	Homo sapiens	pos	21.18	30	F	I
+POS_003	GSM4602243	Nasopharyngeal Swab	Homo sapiens	pos	24.24	47	M	I
+POS_004	GSM4602244	Nasopharyngeal Swab	Homo sapiens	pos	18.91	67	F	G
+POS_005	GSM4602245	Nasopharyngeal Swab	Homo sapiens	pos	25.62	62	M	H
+POS_006	GSM4602246	Nasopharyngeal Swab	Homo sapiens	pos	25.61	52	F	H
+POS_007	GSM4602247	Nasopharyngeal Swab	Homo sapiens	pos	21.8735	39	M	G
+POS_008	GSM4602248	Nasopharyngeal Swab	Homo sapiens	pos	25.91	59	F	I
+POS_009	GSM4602249	Nasopharyngeal Swab	Homo sapiens	pos	21.85	60	F	I
+POS_010	GSM4602250	Nasopharyngeal Swab	Homo sapiens	pos	17.99	71	M	I
+POS_011	GSM4602251	Nasopharyngeal Swab	Homo sapiens	pos	18.63	64	M	H
+POS_012	GSM4602252	Nasopharyngeal Swab	Homo sapiens	pos	19.3	45	F	I
+POS_013	GSM4602253	Nasopharyngeal Swab	Homo sapiens	pos	19.7662	42	not collected	G
+POS_014	GSM4602254	Nasopharyngeal Swab	Homo sapiens	pos	19.47	53	F	M
+POS_015	GSM4602255	Nasopharyngeal Swab	Homo sapiens	pos	19.34	86	F	G
+POS_016	GSM4602256	Nasopharyngeal Swab	Homo sapiens	pos	23.95	50	F	I
+POS_017	GSM4602257	Nasopharyngeal Swab	Homo sapiens	pos	15.5	65	F	H
+POS_018	GSM4602258	Nasopharyngeal Swab	Homo sapiens	pos	25.5	34	F	M
+POS_019	GSM4602259	Nasopharyngeal Swab	Homo sapiens	pos	22.68	67	M	M
+POS_020	GSM4602260	Nasopharyngeal Swab	Homo sapiens	pos	15.2341	61	M	J
+POS_021	GSM4602261	Nasopharyngeal Swab	Homo sapiens	pos	23.8	60	F	J
+POS_022	GSM4602262	Nasopharyngeal Swab	Homo sapiens	pos	19.5	23	M	H
+POS_023	GSM4602263	Nasopharyngeal Swab	Homo sapiens	pos	16.66	61	F	I
+POS_024	GSM4602264	Nasopharyngeal Swab	Homo sapiens	pos	23.21	33	F	I
+POS_025	GSM4602265	Nasopharyngeal Swab	Homo sapiens	pos	17.64	33	F	J
+POS_026	GSM4602266	Nasopharyngeal Swab	Homo sapiens	pos	22.64	24	M	J
+POS_027	GSM4602267	Nasopharyngeal Swab	Homo sapiens	pos	17.31	51	F	J
+POS_028	GSM4602268	Nasopharyngeal Swab	Homo sapiens	pos	18.62	25	M	J
+POS_029	GSM4602269	Nasopharyngeal Swab	Homo sapiens	pos	24.54	82	M	I
+POS_030	GSM4602270	Nasopharyngeal Swab	Homo sapiens	pos	21.19	72	F	H
+POS_031	GSM4602271	Nasopharyngeal Swab	Homo sapiens	pos	19.17	78	M	H
+POS_032	GSM4602272	Nasopharyngeal Swab	Homo sapiens	pos	21.12	72	M	H
+POS_033	GSM4602273	Nasopharyngeal Swab	Homo sapiens	pos	15.92	61	F	O
+POS_034	GSM4602274	Nasopharyngeal Swab	Homo sapiens	pos	19.29	68	F	O
+POS_035	GSM4602275	Nasopharyngeal Swab	Homo sapiens	pos	24.63	34	M	O
+POS_036	GSM4602276	Nasopharyngeal Swab	Homo sapiens	pos	15.29	75	M	O
+POS_037	GSM4602277	Nasopharyngeal Swab	Homo sapiens	pos	23.92	55	F	O
+POS_039	GSM4602278	Nasopharyngeal Swab	Homo sapiens	pos	13.28	46	F	Q
+POS_040	GSM4602279	Nasopharyngeal Swab	Homo sapiens	pos	21.52	27	F	Q
+POS_041	GSM4602280	Nasopharyngeal Swab	Homo sapiens	pos	23.83	31	F	Q
+POS_042	GSM4602281	Nasopharyngeal Swab	Homo sapiens	pos	21.64	51	M	Q
+POS_043	GSM4602282	Nasopharyngeal Swab	Homo sapiens	pos	16.06	46	F	Q
+POS_044	GSM4602283	Nasopharyngeal Swab	Homo sapiens	pos	21.76	51	M	Q
+POS_045	GSM4602284	Nasopharyngeal Swab	Homo sapiens	pos	20.07	71	F	Q
+POS_046	GSM4602285	Nasopharyngeal Swab	Homo sapiens	pos	20.6	88	M	Q
+POS_047	GSM4602286	Nasopharyngeal Swab	Homo sapiens	pos	18.4	71	F	Q
+POS_048	GSM4602287	Nasopharyngeal Swab	Homo sapiens	pos	17.92	41	M	Q
+POS_049	GSM4602288	Nasopharyngeal Swab	Homo sapiens	pos	20.54	51	M	Q
+POS_050	GSM4602289	Nasopharyngeal Swab	Homo sapiens	pos	25.22	53	M	Q
+POS_051	GSM4602290	Nasopharyngeal Swab	Homo sapiens	pos	25.09	52	F	Q
+POS_052	GSM4602291	Nasopharyngeal Swab	Homo sapiens	pos	14.96	80	F	Q
+POS_053	GSM4602292	Nasopharyngeal Swab	Homo sapiens	pos	14.48	37	F	Q
+POS_055	GSM4602293	Nasopharyngeal Swab	Homo sapiens	pos	19.85	51	M	Q
+POS_056	GSM4602294	Nasopharyngeal Swab	Homo sapiens	pos	24.2	41	F	Q
+POS_057	GSM4602295	Nasopharyngeal Swab	Homo sapiens	pos	24.65	64	F	Q
+POS_058	GSM4602296	Nasopharyngeal Swab	Homo sapiens	pos	24.73	28	F	Q
+POS_059	GSM4602297	Nasopharyngeal Swab	Homo sapiens	pos	19.6	37	M	Q
+POS_060	GSM4602298	Nasopharyngeal Swab	Homo sapiens	pos	19.35	62	F	Q
+POS_061	GSM4602299	Nasopharyngeal Swab	Homo sapiens	pos	14.41	78	F	E
+POS_062	GSM4602300	Nasopharyngeal Swab	Homo sapiens	pos	14.29	19	F	F
+POS_063	GSM4602301	Nasopharyngeal Swab	Homo sapiens	pos	20.69	76	M	E
+POS_064	GSM4602302	Nasopharyngeal Swab	Homo sapiens	pos	20.33	23	M	F
+POS_065	GSM4602303	Nasopharyngeal Swab	Homo sapiens	pos	17.09	30	M	F
+POS_066	GSM4602304	Nasopharyngeal Swab	Homo sapiens	pos	25.64	63	F	F
+POS_067	GSM4602305	Nasopharyngeal Swab	Homo sapiens	pos	17.75	75	F	F
+POS_068	GSM4602306	Nasopharyngeal Swab	Homo sapiens	pos	19.71	65	F	F
+POS_069	GSM4602307	Nasopharyngeal Swab	Homo sapiens	pos	23.78	21	F	F
+POS_070	GSM4602308	Nasopharyngeal Swab	Homo sapiens	pos	21.55	51	F	F
+POS_071	GSM4602309	Nasopharyngeal Swab	Homo sapiens	pos	25.31	72	M	F
+POS_072	GSM4602310	Nasopharyngeal Swab	Homo sapiens	pos	20.55	66	M	F
+POS_073	GSM4602311	Nasopharyngeal Swab	Homo sapiens	pos	24.93	57	M	F
+POS_074	GSM4602312	Nasopharyngeal Swab	Homo sapiens	pos	21.11	83	not collected	F
+POS_075	GSM4602313	Nasopharyngeal Swab	Homo sapiens	pos	20.41	56	M	I
+POS_076	GSM4602314	Nasopharyngeal Swab	Homo sapiens	pos	20.24	49	F	I
+POS_077	GSM4602315	Nasopharyngeal Swab	Homo sapiens	pos	20.66	44	F	F
+POS_078	GSM4602316	Nasopharyngeal Swab	Homo sapiens	pos	18.45	49	not collected	F
+POS_079	GSM4602317	Nasopharyngeal Swab	Homo sapiens	pos	22.83	57	F	I
+POS_080	GSM4602318	Nasopharyngeal Swab	Homo sapiens	pos	25.69	34	F	F
+POS_081	GSM4602319	Nasopharyngeal Swab	Homo sapiens	pos	18.37	57	not collected	F
+POS_082	GSM4602320	Nasopharyngeal Swab	Homo sapiens	pos	18.09	46	not collected	F
+POS_083	GSM4602321	Nasopharyngeal Swab	Homo sapiens	pos	16.78	26	M	F
+POS_084	GSM4602322	Nasopharyngeal Swab	Homo sapiens	pos	20.75	69	F	I
+POS_085	GSM4602323	Nasopharyngeal Swab	Homo sapiens	pos	17.11	56	F	O
+POS_086	GSM4602324	Nasopharyngeal Swab	Homo sapiens	pos	21.4	30	M	O
+POS_087	GSM4602325	Nasopharyngeal Swab	Homo sapiens	pos	23.72	58	F	O
+POS_088	GSM4602326	Nasopharyngeal Swab	Homo sapiens	pos	15.04	77	F	O
+POS_089	GSM4602327	Nasopharyngeal Swab	Homo sapiens	pos	22.96	33	F	O
+POS_090	GSM4602328	Nasopharyngeal Swab	Homo sapiens	pos	23.85	53	M	O
+POS_092	GSM4602329	Nasopharyngeal Swab	Homo sapiens	pos	14.84	56	F	O
+POS_093	GSM4602330	Nasopharyngeal Swab	Homo sapiens	pos	14.96	32	M	O
+POS_094	GSM4602331	Nasopharyngeal Swab	Homo sapiens	pos	12.32	44	M	O
+POS_095	GSM4602332	Nasopharyngeal Swab	Homo sapiens	pos	20.32	28	F	O
+POS_096	GSM4602333	Nasopharyngeal Swab	Homo sapiens	pos	20.55	46	F	O
+POS_097	GSM4602334	Nasopharyngeal Swab	Homo sapiens	pos	20.73	28	F	Q
+POS_098	GSM4602335	Nasopharyngeal Swab	Homo sapiens	pos	14.79	43	M	Q
+POS_099	GSM4602336	Nasopharyngeal Swab	Homo sapiens	pos	28.78	72	F	B
+POS_100	GSM4602337	Nasopharyngeal Swab	Homo sapiens	pos	23.11	54	F	C
+POS_101	GSM4602338	Nasopharyngeal Swab	Homo sapiens	pos	27.8	22	F	C
+POS_102	GSM4602339	Nasopharyngeal Swab	Homo sapiens	pos	15.23	64	M	B
+POS_103	GSM4602340	Nasopharyngeal Swab	Homo sapiens	pos	18.31	43	F	B
+POS_104	GSM4602341	Nasopharyngeal Swab	Homo sapiens	pos	24.94	59	M	B
+POS_105	GSM4602342	Nasopharyngeal Swab	Homo sapiens	pos	25.49	81	M	B
+POS_106	GSM4602343	Nasopharyngeal Swab	Homo sapiens	pos	19.18	54	M	B
+POS_107	GSM4602344	Nasopharyngeal Swab	Homo sapiens	pos	23.01	65	M	B
+POS_108	GSM4602345	Nasopharyngeal Swab	Homo sapiens	pos	25.43	67	F	B
+POS_109	GSM4602346	Nasopharyngeal Swab	Homo sapiens	pos	22.34	80	M	C
+POS_111	GSM4602347	Nasopharyngeal Swab	Homo sapiens	pos	21.31	43	F	B
+POS_112	GSM4602348	Nasopharyngeal Swab	Homo sapiens	pos	17.81	49	M	M
+POS_113	GSM4602349	Nasopharyngeal Swab	Homo sapiens	pos	26.34	53	M	L
+POS_114	GSM4602350	Nasopharyngeal Swab	Homo sapiens	pos	23.51	90+	F	L
+POS_115	GSM4602351	Nasopharyngeal Swab	Homo sapiens	pos	21.76	38	F	L
+POS_116	GSM4602352	Nasopharyngeal Swab	Homo sapiens	pos	23.53	70	M	L
+POS_117	GSM4602353	Nasopharyngeal Swab	Homo sapiens	pos	22.74	38	not collected	L
+POS_118	GSM4602354	Nasopharyngeal Swab	Homo sapiens	pos	16.84	54	F	L
+POS_119	GSM4602355	Nasopharyngeal Swab	Homo sapiens	pos	17.08	66	F	L
+POS_120	GSM4602356	Nasopharyngeal Swab	Homo sapiens	pos	21.93	67	M	L
+POS_121	GSM4602357	Nasopharyngeal Swab	Homo sapiens	pos	14.5	36	not collected	L
+POS_122	GSM4602358	Nasopharyngeal Swab	Homo sapiens	pos	20.18	56	F	L
+POS_123	GSM4602359	Nasopharyngeal Swab	Homo sapiens	pos	17.09	41	not collected	L
+POS_124	GSM4602360	Nasopharyngeal Swab	Homo sapiens	pos	19.56	20	not collected	L
+POS_125	GSM4602361	Nasopharyngeal Swab	Homo sapiens	pos	18.65	51	not collected	L
+POS_126	GSM4602362	Nasopharyngeal Swab	Homo sapiens	pos	19.08	66	F	L
+POS_127	GSM4602363	Nasopharyngeal Swab	Homo sapiens	pos	18.31	35	F	M
+POS_128	GSM4602364	Nasopharyngeal Swab	Homo sapiens	pos	16.46	90+	F	L
+POS_129	GSM4602365	Nasopharyngeal Swab	Homo sapiens	pos	24.21	47	F	M
+POS_130	GSM4602366	Nasopharyngeal Swab	Homo sapiens	pos	16.43	35	F	L
+POS_131	GSM4602367	Nasopharyngeal Swab	Homo sapiens	pos	21.92	27	M	M
+POS_132	GSM4602368	Nasopharyngeal Swab	Homo sapiens	pos	19.92	90+	M	L
+POS_133	GSM4602369	Nasopharyngeal Swab	Homo sapiens	pos	24.16	29	F	L
+POS_134	GSM4602370	Nasopharyngeal Swab	Homo sapiens	pos	20.59	51	F	M
+POS_135	GSM4602371	Nasopharyngeal Swab	Homo sapiens	pos	17.2	50	F	L
+POS_136	GSM4602372	Nasopharyngeal Swab	Homo sapiens	pos	25.86	28	F	L
+POS_137	GSM4602373	Nasopharyngeal Swab	Homo sapiens	pos	25.36	30	M	N
+POS_138	GSM4602374	Nasopharyngeal Swab	Homo sapiens	pos	26.01	27	M	L
+POS_139	GSM4602375	Nasopharyngeal Swab	Homo sapiens	pos	20.26	48	F	N
+POS_141	GSM4602376	Nasopharyngeal Swab	Homo sapiens	pos	24.59	64	M	N
+POS_142	GSM4602377	Nasopharyngeal Swab	Homo sapiens	pos	21.93	80	M	L
+POS_143	GSM4602378	Nasopharyngeal Swab	Homo sapiens	pos	14.55	52	not collected	L
+POS_144	GSM4602379	Nasopharyngeal Swab	Homo sapiens	pos	24.82	44	M	P
+POS_145	GSM4602380	Nasopharyngeal Swab	Homo sapiens	pos	17.57	90+	M	N
+POS_146	GSM4602381	Nasopharyngeal Swab	Homo sapiens	pos	18.42	41	M	P
+POS_147	GSM4602382	Nasopharyngeal Swab	Homo sapiens	pos	22.14	46	M	P
+POS_148	GSM4602383	Nasopharyngeal Swab	Homo sapiens	pos	19.6	63	F	P
+POS_149	GSM4602384	Nasopharyngeal Swab	Homo sapiens	pos	22.39	76	M	N
+POS_150	GSM4602385	Nasopharyngeal Swab	Homo sapiens	pos	19.71	30	F	P
+POS_151	GSM4602386	Nasopharyngeal Swab	Homo sapiens	pos	22.03	29	F	P
+POS_152	GSM4602387	Nasopharyngeal Swab	Homo sapiens	pos	22.87	41	M	N
+POS_153	GSM4602388	Nasopharyngeal Swab	Homo sapiens	pos	24.15	53	M	P
+POS_154	GSM4602389	Nasopharyngeal Swab	Homo sapiens	pos	24.17	20	not collected	P
+POS_155	GSM4602390	Nasopharyngeal Swab	Homo sapiens	pos	18.21	39	F	K
+POS_156	GSM4602391	Nasopharyngeal Swab	Homo sapiens	pos	17.73	25	F	H
+POS_157	GSM4602392	Nasopharyngeal Swab	Homo sapiens	pos	21.79	72	F	H
+POS_158	GSM4602393	Nasopharyngeal Swab	Homo sapiens	pos	18.71	27	F	L
+POS_159	GSM4602394	Nasopharyngeal Swab	Homo sapiens	pos	25.34	30	M	H
+POS_160	GSM4602395	Nasopharyngeal Swab	Homo sapiens	pos	24.94	82	F	H
+POS_161	GSM4602396	Nasopharyngeal Swab	Homo sapiens	pos	24.8097	87	F	G
+POS_162	GSM4602397	Nasopharyngeal Swab	Homo sapiens	pos	18.93	56	M	K
+POS_163	GSM4602398	Nasopharyngeal Swab	Homo sapiens	pos	22.83	70	M	H
+POS_164	GSM4602399	Nasopharyngeal Swab	Homo sapiens	pos	20.2725	66	F	J
+POS_165	GSM4602400	Nasopharyngeal Swab	Homo sapiens	pos	19.637	72	F	J
+POS_166	GSM4602401	Nasopharyngeal Swab	Homo sapiens	pos	18.46	50	M	H
+POS_167	GSM4602402	Nasopharyngeal Swab	Homo sapiens	pos	24.4803	49	F	G
+POS_168	GSM4602403	Nasopharyngeal Swab	Homo sapiens	pos	16.5525	56	not collected	J
+POS_169	GSM4602404	Nasopharyngeal Swab	Homo sapiens	pos	23.54	50	F	M
+POS_170	GSM4602405	Nasopharyngeal Swab	Homo sapiens	pos	18.69	52	not collected	L
+POS_171	GSM4602406	Nasopharyngeal Swab	Homo sapiens	pos	20.73	75	not collected	H
+POS_172	GSM4602407	Nasopharyngeal Swab	Homo sapiens	pos	21.93	90+	F	M
+POS_173	GSM4602408	Nasopharyngeal Swab	Homo sapiens	pos	24.78	82	F	K
+POS_174	GSM4602409	Nasopharyngeal Swab	Homo sapiens	pos	23.12	30	M	J
+POS_175	GSM4602410	Nasopharyngeal Swab	Homo sapiens	pos	15.17	83	F	K
+POS_176	GSM4602411	Nasopharyngeal Swab	Homo sapiens	pos	23.33	21	not collected	L
+POS_177	GSM4602412	Nasopharyngeal Swab	Homo sapiens	pos	22.53	45	not collected	L
+POS_178	GSM4602413	Nasopharyngeal Swab	Homo sapiens	pos	18.64	64	not collected	L
+POS_179	GSM4602414	Nasopharyngeal Swab	Homo sapiens	pos	20.91	48	F	L
+POS_180	GSM4602415	Nasopharyngeal Swab	Homo sapiens	pos	14.6424	76	M	G
+POS_181	GSM4602416	Nasopharyngeal Swab	Homo sapiens	pos	23.1274	37	M	G
+POS_182	GSM4602417	Nasopharyngeal Swab	Homo sapiens	pos	14.9152	90+	F	G
+POS_183	GSM4602418	Nasopharyngeal Swab	Homo sapiens	pos	20.81	50	M	J
+POS_184	GSM4602419	Nasopharyngeal Swab	Homo sapiens	pos	22.8	48	M	J
+POS_185	GSM4602420	Nasopharyngeal Swab	Homo sapiens	pos	20.11	90+	M	Q
+POS_186	GSM4602421	Nasopharyngeal Swab	Homo sapiens	pos	22.54	40	F	Q
+POS_187	GSM4602422	Nasopharyngeal Swab	Homo sapiens	pos	15.64	31	F	Q
+POS_188	GSM4602423	Nasopharyngeal Swab	Homo sapiens	pos	19.94	22	F	Q
+POS_189	GSM4602424	Nasopharyngeal Swab	Homo sapiens	pos	25.25	61	M	Q
+POS_190	GSM4602425	Nasopharyngeal Swab	Homo sapiens	pos	22.54	24	F	Q
+POS_191	GSM4602426	Nasopharyngeal Swab	Homo sapiens	pos	20.33	67	M	Q
+POS_192	GSM4602427	Nasopharyngeal Swab	Homo sapiens	pos	22.94	37	F	Q
+POS_193	GSM4602428	Nasopharyngeal Swab	Homo sapiens	pos	24.16	51	M	Q
+POS_194	GSM4602429	Nasopharyngeal Swab	Homo sapiens	pos	19.38	83	F	Q
+POS_195	GSM4602430	Nasopharyngeal Swab	Homo sapiens	pos	18.81	39	M	Q
+POS_196	GSM4602431	Nasopharyngeal Swab	Homo sapiens	pos	16.24	41	M	Q
+POS_197	GSM4602432	Nasopharyngeal Swab	Homo sapiens	pos	20.99	48	F	Q
+POS_198	GSM4602433	Nasopharyngeal Swab	Homo sapiens	pos	21.36	26	F	Q
+POS_199	GSM4602434	Nasopharyngeal Swab	Homo sapiens	pos	18.32	79	F	Q
+POS_200	GSM4602435	Nasopharyngeal Swab	Homo sapiens	pos	20.92	62	M	Q
+POS_201	GSM4602436	Nasopharyngeal Swab	Homo sapiens	pos	20.38	76	M	Q
+POS_202	GSM4602437	Nasopharyngeal Swab	Homo sapiens	pos	25.59	44	M	Q
+POS_203	GSM4602438	Nasopharyngeal Swab	Homo sapiens	pos	20.42	57	F	Q
+POS_204	GSM4602439	Nasopharyngeal Swab	Homo sapiens	pos	18.15	72	M	Q
+POS_205	GSM4602440	Nasopharyngeal Swab	Homo sapiens	pos	22.36	59	F	Q
+POS_206	GSM4602441	Nasopharyngeal Swab	Homo sapiens	pos	24.67	60	M	Q
+POS_207	GSM4602442	Nasopharyngeal Swab	Homo sapiens	pos	21.44	76	F	Q
+POS_208	GSM4602443	Nasopharyngeal Swab	Homo sapiens	pos	20.23	32	F	Q
+POS_209	GSM4602444	Nasopharyngeal Swab	Homo sapiens	pos	20.48	66	M	Q
+POS_210	GSM4602445	Nasopharyngeal Swab	Homo sapiens	pos	18.29	65	M	Q
+POS_211	GSM4602446	Nasopharyngeal Swab	Homo sapiens	pos	22.97	33	F	Q
+POS_212	GSM4602447	Nasopharyngeal Swab	Homo sapiens	pos	19.08	72	M	Q
+POS_213	GSM4602448	Nasopharyngeal Swab	Homo sapiens	pos	23.81	12	M	Q
+POS_214	GSM4602449	Nasopharyngeal Swab	Homo sapiens	pos	23.9	51	M	K
+POS_215	GSM4602450	Nasopharyngeal Swab	Homo sapiens	pos	19.12	80	M	M
+POS_216	GSM4602451	Nasopharyngeal Swab	Homo sapiens	pos	24.03	45	F	H
+POS_217	GSM4602452	Nasopharyngeal Swab	Homo sapiens	pos	23.9381	57	F	G
+POS_218	GSM4602453	Nasopharyngeal Swab	Homo sapiens	pos	24.66	57	M	J
+POS_219	GSM4602454	Nasopharyngeal Swab	Homo sapiens	pos	23.38	47	F	H
+POS_220	GSM4602455	Nasopharyngeal Swab	Homo sapiens	pos	19.68	86	F	H
+POS_221	GSM4602456	Nasopharyngeal Swab	Homo sapiens	pos	16.18	29	M	L
+POS_222	GSM4602457	Nasopharyngeal Swab	Homo sapiens	pos	16.77	33	M	H
+POS_223	GSM4602458	Nasopharyngeal Swab	Homo sapiens	pos	21.34	43	M	K
+POS_224	GSM4602459	Nasopharyngeal Swab	Homo sapiens	pos	25.62	31	F	H
+POS_225	GSM4602460	Nasopharyngeal Swab	Homo sapiens	pos	27.24	78	F	B
+POS_226	GSM4602461	Nasopharyngeal Swab	Homo sapiens	pos	22.89	79	F	B
+POS_227	GSM4602462	Nasopharyngeal Swab	Homo sapiens	pos	19.13	90+	F	B
+POS_228	GSM4602463	Nasopharyngeal Swab	Homo sapiens	pos	27.92	81	M	B
+POS_229	GSM4602464	Nasopharyngeal Swab	Homo sapiens	pos	21.27	21	F	B
+POS_230	GSM4602465	Nasopharyngeal Swab	Homo sapiens	pos	27.68	71	M	B
+POS_231	GSM4602466	Nasopharyngeal Swab	Homo sapiens	pos	29.69	82	not collected	C
+POS_232	GSM4602467	Nasopharyngeal Swab	Homo sapiens	pos	23.25	41	M	C
+POS_233	GSM4602468	Nasopharyngeal Swab	Homo sapiens	pos	24.18	35	M	C
+POS_234	GSM4602469	Nasopharyngeal Swab	Homo sapiens	pos	18.27	58	F	C
+POS_236	GSM4602470	Nasopharyngeal Swab	Homo sapiens	pos	18.22	75	M	C
+POS_237	GSM4602471	Nasopharyngeal Swab	Homo sapiens	pos	25.77	77	not collected	C
+POS_238	GSM4602472	Nasopharyngeal Swab	Homo sapiens	pos	14.43	53	M	C
+POS_239	GSM4602473	Nasopharyngeal Swab	Homo sapiens	pos	17.26	70	F	C
+POS_240	GSM4602474	Nasopharyngeal Swab	Homo sapiens	pos	16.71	41	M	C
+POS_241	GSM4602475	Nasopharyngeal Swab	Homo sapiens	pos	25.49	59	M	D
+POS_242	GSM4602476	Nasopharyngeal Swab	Homo sapiens	pos	17.66	43	F	C
+POS_243	GSM4602477	Nasopharyngeal Swab	Homo sapiens	pos	22.35	22	M	D
+POS_244	GSM4602478	Nasopharyngeal Swab	Homo sapiens	pos	22	55	M	D
+POS_245	GSM4602479	Nasopharyngeal Swab	Homo sapiens	pos	19.96	67	F	C
+POS_246	GSM4602480	Nasopharyngeal Swab	Homo sapiens	pos	26.91	57	F	D
+POS_247	GSM4602481	Nasopharyngeal Swab	Homo sapiens	pos	20.68	71	F	D
+POS_249	GSM4602482	Nasopharyngeal Swab	Homo sapiens	pos	25.17	62	F	D
+POS_250	GSM4602483	Nasopharyngeal Swab	Homo sapiens	pos	19.38	64	M	C
+POS_251	GSM4602484	Nasopharyngeal Swab	Homo sapiens	pos	18.35	16	M	D
+POS_252	GSM4602485	Nasopharyngeal Swab	Homo sapiens	pos	20.37	58	not collected	C
+POS_253	GSM4602486	Nasopharyngeal Swab	Homo sapiens	pos	24.96	37	F	D
+POS_254	GSM4602487	Nasopharyngeal Swab	Homo sapiens	pos	22.57	37	F	E
+POS_255	GSM4602488	Nasopharyngeal Swab	Homo sapiens	pos	25.37	56	M	E
+POS_256	GSM4602489	Nasopharyngeal Swab	Homo sapiens	pos	25.18	79	F	E
+POS_257	GSM4602490	Nasopharyngeal Swab	Homo sapiens	pos	22.06	49	F	N
+POS_258	GSM4602491	Nasopharyngeal Swab	Homo sapiens	pos	14.8	63	F	N
+POS_259	GSM4602492	Nasopharyngeal Swab	Homo sapiens	pos	19.75	58	M	N
+POS_260	GSM4602493	Nasopharyngeal Swab	Homo sapiens	pos	19.91	90+	F	N
+POS_261	GSM4602494	Nasopharyngeal Swab	Homo sapiens	pos	25.87	79	F	N
+POS_262	GSM4602495	Nasopharyngeal Swab	Homo sapiens	pos	21.66	70	M	L
+POS_263	GSM4602496	Nasopharyngeal Swab	Homo sapiens	pos	20.17	35	M	P
+POS_264	GSM4602497	Nasopharyngeal Swab	Homo sapiens	pos	26.2	62	F	P
+POS_265	GSM4602498	Nasopharyngeal Swab	Homo sapiens	pos	15.14	57	M	P
+POS_266	GSM4602499	Nasopharyngeal Swab	Homo sapiens	pos	17.7	36	F	P
+POS_267	GSM4602500	Nasopharyngeal Swab	Homo sapiens	pos	27.86	41	F	P
+POS_268	GSM4602501	Nasopharyngeal Swab	Homo sapiens	pos	19.13	63	M	P
+POS_269	GSM4602502	Nasopharyngeal Swab	Homo sapiens	pos	18.72	61	F	P
+POS_270	GSM4602503	Nasopharyngeal Swab	Homo sapiens	pos	20.27	35	F	P
+POS_271	GSM4602504	Nasopharyngeal Swab	Homo sapiens	pos	24	57	F	P
+POS_272	GSM4602505	Nasopharyngeal Swab	Homo sapiens	pos	20.86	52	not collected	P
+POS_273	GSM4602506	Nasopharyngeal Swab	Homo sapiens	pos	22.12	45	M	P
+POS_274	GSM4602507	Nasopharyngeal Swab	Homo sapiens	pos	26.78	39	F	P
+POS_275	GSM4602508	Nasopharyngeal Swab	Homo sapiens	pos	19.41	30	M	P
+POS_276	GSM4602509	Nasopharyngeal Swab	Homo sapiens	pos	25.65	64	M	N
+POS_277	GSM4602510	Nasopharyngeal Swab	Homo sapiens	pos	17.79	57	M	P
+POS_278	GSM4602511	Nasopharyngeal Swab	Homo sapiens	pos	21.29	53	F	P
+POS_279	GSM4602512	Nasopharyngeal Swab	Homo sapiens	pos	24.26	57	M	P
+POS_280	GSM4602513	Nasopharyngeal Swab	Homo sapiens	pos	19.11	72	F	P
+POS_281	GSM4602514	Nasopharyngeal Swab	Homo sapiens	pos	19.1	23	M	P
+POS_282	GSM4602515	Nasopharyngeal Swab	Homo sapiens	pos	24.87	88	F	P
+POS_283	GSM4602516	Nasopharyngeal Swab	Homo sapiens	pos	19.23	90+	F	P
+POS_284	GSM4602517	Nasopharyngeal Swab	Homo sapiens	pos	24.47	90+	F	P
+POS_285	GSM4602518	Nasopharyngeal Swab	Homo sapiens	pos	18.55	60	F	P
+POS_286	GSM4602519	Nasopharyngeal Swab	Homo sapiens	pos	20.31	40	F	P
+POS_287	GSM4602520	Nasopharyngeal Swab	Homo sapiens	pos	21.91	90+	M	P
+POS_288	GSM4602521	Nasopharyngeal Swab	Homo sapiens	pos	19.74	80	M	P
+POS_289	GSM4602522	Nasopharyngeal Swab	Homo sapiens	pos	24.82	19	F	O
+POS_290	GSM4602523	Nasopharyngeal Swab	Homo sapiens	pos	25.24	77	F	D
+POS_291	GSM4602524	Nasopharyngeal Swab	Homo sapiens	pos	19.14	76	F	D
+POS_292	GSM4602525	Nasopharyngeal Swab	Homo sapiens	pos	16.7	53	M	D
+POS_293	GSM4602526	Nasopharyngeal Swab	Homo sapiens	pos	22.8	58	M	E
+POS_295	GSM4602527	Nasopharyngeal Swab	Homo sapiens	pos	21.34	72	not collected	D
+POS_296	GSM4602528	Nasopharyngeal Swab	Homo sapiens	pos	20.02	71	not collected	D
+POS_297	GSM4602529	Nasopharyngeal Swab	Homo sapiens	pos	17.85	36	not collected	D
+POS_298	GSM4602530	Nasopharyngeal Swab	Homo sapiens	pos	17.73	49	M	E
+POS_299	GSM4602531	Nasopharyngeal Swab	Homo sapiens	pos	21.19	76	F	E
+POS_300	GSM4602532	Nasopharyngeal Swab	Homo sapiens	pos	25.27	70	M	E
+POS_301	GSM4602533	Nasopharyngeal Swab	Homo sapiens	pos	16.6	28	F	E
+POS_302	GSM4602534	Nasopharyngeal Swab	Homo sapiens	pos	23.92	32	M	E
+POS_303	GSM4602535	Nasopharyngeal Swab	Homo sapiens	pos	22.292	84	F	E
+POS_304	GSM4602536	Nasopharyngeal Swab	Homo sapiens	pos	18.15	90+	F	E
+POS_305	GSM4602537	Nasopharyngeal Swab	Homo sapiens	pos	21.77	25	F	E
+POS_306	GSM4602538	Nasopharyngeal Swab	Homo sapiens	pos	25.53	70	F	E
+POS_307	GSM4602539	Nasopharyngeal Swab	Homo sapiens	pos	18.56	24	M	E
+POS_308	GSM4602540	Nasopharyngeal Swab	Homo sapiens	pos	17.72	48	F	F
+POS_309	GSM4602541	Nasopharyngeal Swab	Homo sapiens	pos	20.29	28	M	E
+POS_310	GSM4602542	Nasopharyngeal Swab	Homo sapiens	pos	20.49	40	M	F
+POS_311	GSM4602543	Nasopharyngeal Swab	Homo sapiens	pos	25.37	70	M	F
+POS_312	GSM4602544	Nasopharyngeal Swab	Homo sapiens	pos	23.99	58	F	E
+POS_313	GSM4602545	Nasopharyngeal Swab	Homo sapiens	pos	18.92	70	M	E
+POS_314	GSM4602546	Nasopharyngeal Swab	Homo sapiens	pos	22.15	89	M	E
+POS_315	GSM4602547	Nasopharyngeal Swab	Homo sapiens	pos	15.87	89	M	E
+POS_316	GSM4602548	Nasopharyngeal Swab	Homo sapiens	pos	21.48	52	F	F
+POS_317	GSM4602549	Nasopharyngeal Swab	Homo sapiens	pos	23.35	71	M	F
+POS_318	GSM4602550	Nasopharyngeal Swab	Homo sapiens	pos	18.01	48	not collected	E
+POS_319	GSM4602551	Nasopharyngeal Swab	Homo sapiens	pos	23.8	66	not collected	F
+POS_320	GSM4602552	Nasopharyngeal Swab	Homo sapiens	pos	26.11	65	M	E
+POS_321	GSM4602553	Nasopharyngeal Swab	Homo sapiens	pos	21.64	87	F	P
+POS_322	GSM4602554	Nasopharyngeal Swab	Homo sapiens	pos	22.52	78	F	P
+POS_323	GSM4602555	Nasopharyngeal Swab	Homo sapiens	pos	20.02	90+	M	P
+POS_324	GSM4602556	Nasopharyngeal Swab	Homo sapiens	pos	16.82	39	M	P
+POS_325	GSM4602557	Nasopharyngeal Swab	Homo sapiens	pos	16.41	38	M	P
+POS_326	GSM4602558	Nasopharyngeal Swab	Homo sapiens	pos	20.62	58	M	P
+POS_327	GSM4602559	Nasopharyngeal Swab	Homo sapiens	pos	19.81	56	F	P
+POS_328	GSM4602560	Nasopharyngeal Swab	Homo sapiens	pos	18.58	85	M	P
+POS_329	GSM4602561	Nasopharyngeal Swab	Homo sapiens	pos	20.36	47	M	P
+POS_330	GSM4602562	Nasopharyngeal Swab	Homo sapiens	pos	20.19	51	M	P
+POS_331	GSM4602563	Nasopharyngeal Swab	Homo sapiens	pos	21.39	58	F	P
+POS_332	GSM4602564	Nasopharyngeal Swab	Homo sapiens	pos	20.51	42	M	P
+POS_333	GSM4602565	Nasopharyngeal Swab	Homo sapiens	pos	20.24	78	M	P
+POS_334	GSM4602566	Nasopharyngeal Swab	Homo sapiens	pos	20.44	56	F	P
+POS_335	GSM4602567	Nasopharyngeal Swab	Homo sapiens	pos	18.68	39	F	O
+POS_336	GSM4602568	Nasopharyngeal Swab	Homo sapiens	pos	19.39	50	M	O
+POS_337	GSM4602569	Nasopharyngeal Swab	Homo sapiens	pos	19.64	63	M	O
+POS_338	GSM4602570	Nasopharyngeal Swab	Homo sapiens	pos	15.28	64	not collected	P
+POS_339	GSM4602571	Nasopharyngeal Swab	Homo sapiens	pos	24.46	22	M	P
+POS_340	GSM4602572	Nasopharyngeal Swab	Homo sapiens	pos	20.13	71	not collected	P
+POS_341	GSM4602573	Nasopharyngeal Swab	Homo sapiens	pos	17.73	80	F	P
+POS_342	GSM4602574	Nasopharyngeal Swab	Homo sapiens	pos	22.4	32	F	O
+POS_343	GSM4602575	Nasopharyngeal Swab	Homo sapiens	pos	23.08	85	M	P
+POS_344	GSM4602576	Nasopharyngeal Swab	Homo sapiens	pos	22.38	56	not collected	P
+POS_345	GSM4602577	Nasopharyngeal Swab	Homo sapiens	pos	24.65	71	F	O
+POS_346	GSM4602578	Nasopharyngeal Swab	Homo sapiens	pos	22.25	61	F	P
+POS_347	GSM4602579	Nasopharyngeal Swab	Homo sapiens	pos	23.89	50	not collected	O
+POS_348	GSM4602580	Nasopharyngeal Swab	Homo sapiens	pos	17.61	28	F	O
+POS_349	GSM4602581	Nasopharyngeal Swab	Homo sapiens	pos	23.59	40	M	O
+POS_350	GSM4602582	Nasopharyngeal Swab	Homo sapiens	pos	25.93	84	F	O
+POS_351	GSM4602583	Nasopharyngeal Swab	Homo sapiens	pos	18.53	24	F	O
+POS_352	GSM4602584	Nasopharyngeal Swab	Homo sapiens	pos	13.7	60	F	O
+POS_353	GSM4602585	Nasopharyngeal Swab	Homo sapiens	pos	29.44	28	M	A
+POS_354	GSM4602586	Nasopharyngeal Swab	Homo sapiens	pos	27.61	22	F	A
+POS_355	GSM4602587	Nasopharyngeal Swab	Homo sapiens	pos	24.28	90+	F	A
+POS_356	GSM4602588	Nasopharyngeal Swab	Homo sapiens	pos	21.8	71	F	A
+POS_357	GSM4602589	Nasopharyngeal Swab	Homo sapiens	pos	24.13	74	M	A
+POS_358	GSM4602590	Nasopharyngeal Swab	Homo sapiens	pos	24.28	90+	F	A
+POS_359	GSM4602591	Nasopharyngeal Swab	Homo sapiens	pos	23.46	81	F	A
+POS_360	GSM4602592	Nasopharyngeal Swab	Homo sapiens	pos	29.13	86	M	A
+POS_361	GSM4602593	Nasopharyngeal Swab	Homo sapiens	pos	28.04	90+	F	A
+POS_362	GSM4602594	Nasopharyngeal Swab	Homo sapiens	pos	16.43	82	M	A
+POS_363	GSM4602595	Nasopharyngeal Swab	Homo sapiens	pos	21.08	90+	M	A
+POS_364	GSM4602596	Nasopharyngeal Swab	Homo sapiens	pos	22.03	85	F	A
+POS_365	GSM4602597	Nasopharyngeal Swab	Homo sapiens	pos	26.94	70	F	A
+POS_366	GSM4602598	Nasopharyngeal Swab	Homo sapiens	pos	30.54	90+	F	A
+POS_367	GSM4602599	Nasopharyngeal Swab	Homo sapiens	pos	27.3	85	F	A
+POS_368	GSM4602600	Nasopharyngeal Swab	Homo sapiens	pos	27.47	54	M	A
+POS_369	GSM4602601	Nasopharyngeal Swab	Homo sapiens	pos	28.43	58	M	A
+POS_370	GSM4602602	Nasopharyngeal Swab	Homo sapiens	pos	27.95	62	not collected	A
+POS_371	GSM4602603	Nasopharyngeal Swab	Homo sapiens	pos	25.43	78	M	A
+POS_372	GSM4602604	Nasopharyngeal Swab	Homo sapiens	pos	16.57	90+	F	J
+POS_373	GSM4602605	Nasopharyngeal Swab	Homo sapiens	pos	25.6408	39	M	G
+POS_374	GSM4602606	Nasopharyngeal Swab	Homo sapiens	pos	13.1299	45	not collected	J
+POS_375	GSM4602607	Nasopharyngeal Swab	Homo sapiens	pos	20.2351	57	not collected	J
+POS_376	GSM4602608	Nasopharyngeal Swab	Homo sapiens	pos	22.57	28	F	J
+POS_377	GSM4602609	Nasopharyngeal Swab	Homo sapiens	pos	22.82	85	F	L
+POS_378	GSM4602610	Nasopharyngeal Swab	Homo sapiens	pos	19.69	90+	M	M
+POS_379	GSM4602611	Nasopharyngeal Swab	Homo sapiens	pos	17	49	not collected	L
+POS_380	GSM4602612	Nasopharyngeal Swab	Homo sapiens	pos	24.6	55	M	H
+POS_381	GSM4602613	Nasopharyngeal Swab	Homo sapiens	pos	24.39	78	F	J
+POS_382	GSM4602614	Nasopharyngeal Swab	Homo sapiens	pos	23.11	77	M	K
+POS_383	GSM4602615	Nasopharyngeal Swab	Homo sapiens	pos	23.86	59	M	K
+POS_384	GSM4602616	Nasopharyngeal Swab	Homo sapiens	pos	14.9203	47	M	G
+POS_385	GSM4602617	Nasopharyngeal Swab	Homo sapiens	pos	17.73	58	F	J
+POS_386	GSM4602618	Nasopharyngeal Swab	Homo sapiens	pos	24.33	63	M	J
+POS_387	GSM4602619	Nasopharyngeal Swab	Homo sapiens	pos	23.53	55	F	J
+POS_388	GSM4602620	Nasopharyngeal Swab	Homo sapiens	pos	21.9453	78	F	G
+POS_389	GSM4602621	Nasopharyngeal Swab	Homo sapiens	pos	21.46	18	F	J
+POS_390	GSM4602622	Nasopharyngeal Swab	Homo sapiens	pos	20.22	44	F	J
+POS_391	GSM4602623	Nasopharyngeal Swab	Homo sapiens	pos	21.197	54	F	G
+POS_392	GSM4602624	Nasopharyngeal Swab	Homo sapiens	pos	25.8747	41	F	G
+POS_393	GSM4602625	Nasopharyngeal Swab	Homo sapiens	pos	19.19	33	F	J
+POS_394	GSM4602626	Nasopharyngeal Swab	Homo sapiens	pos	25.34	2	M	L
+POS_395	GSM4602627	Nasopharyngeal Swab	Homo sapiens	pos	17.09	37	F	J
+POS_396	GSM4602628	Nasopharyngeal Swab	Homo sapiens	pos	22.47	72	M	J
+POS_397	GSM4602629	Nasopharyngeal Swab	Homo sapiens	pos	22.81	48	F	K
+POS_398	GSM4602630	Nasopharyngeal Swab	Homo sapiens	pos	24.98	75	F	M
+POS_399	GSM4602631	Nasopharyngeal Swab	Homo sapiens	pos	19.43	58	F	K
+POS_400	GSM4602632	Nasopharyngeal Swab	Homo sapiens	pos	21.46	82	not collected	M
+POS_401	GSM4602634	Nasopharyngeal Swab	Homo sapiens	pos	25.46	78	F	L
+POS_402	GSM4602635	Nasopharyngeal Swab	Homo sapiens	pos	19.5	81	M	M
+POS_403	GSM4602636	Nasopharyngeal Swab	Homo sapiens	pos	16.46	57	F	M
+POS_404	GSM4602637	Nasopharyngeal Swab	Homo sapiens	pos	21.19	74	M	L
+POS_405	GSM4602638	Nasopharyngeal Swab	Homo sapiens	pos	21.02	54	M	L
+POS_406	GSM4602639	Nasopharyngeal Swab	Homo sapiens	pos	22.81	50	M	L
+POS_407	GSM4602640	Nasopharyngeal Swab	Homo sapiens	pos	17.9	37	F	L
+POS_408	GSM4602641	Nasopharyngeal Swab	Homo sapiens	pos	25.58	38	M	L
+POS_409	GSM4602642	Nasopharyngeal Swab	Homo sapiens	pos	22.09	45	M	L
+POS_410	GSM4602643	Nasopharyngeal Swab	Homo sapiens	pos	21.5	78	M	M
+POS_411	GSM4602644	Nasopharyngeal Swab	Homo sapiens	pos	21.8405	78	M	G
+POS_412	GSM4602645	Nasopharyngeal Swab	Homo sapiens	pos	19.11	65	M	L
+POS_413	GSM4602646	Nasopharyngeal Swab	Homo sapiens	pos	26.32	42	F	N
+POS_414	GSM4602647	Nasopharyngeal Swab	Homo sapiens	pos	19.44	35	M	L
+POS_415	GSM4602648	Nasopharyngeal Swab	Homo sapiens	pos	24.41	35	M	M
+POS_416	GSM4602649	Nasopharyngeal Swab	Homo sapiens	pos	23.88	39	F	M
+POS_417	GSM4602650	Nasopharyngeal Swab	Homo sapiens	pos	19.18	48	M	Q
+POS_418	GSM4602651	Nasopharyngeal Swab	Homo sapiens	pos	25.43	42	M	Q
+POS_419	GSM4602652	Nasopharyngeal Swab	Homo sapiens	pos	20.99	53	M	Q
+POS_420	GSM4602653	Nasopharyngeal Swab	Homo sapiens	pos	17.56	61	F	Q
+POS_421	GSM4602654	Nasopharyngeal Swab	Homo sapiens	pos	21.58	51	M	Q
+POS_422	GSM4602655	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	T
+POS_423	GSM4602656	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	T
+POS_424	GSM4602657	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	T
+POS_425	GSM4602658	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	T
+POS_426	GSM4602659	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	T
+POS_427	GSM4602660	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	T
+POS_428	GSM4602661	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	T
+POS_429	GSM4602662	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	T
+POS_430	GSM4602663	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	R
+POS_431	GSM4602664	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	R
+POS_432	GSM4602665	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	R
+POS_433	GSM4602666	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	R
+POS_434	GSM4602667	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	R
+POS_435	GSM4602668	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	R
+POS_436	GSM4602669	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	R
+POS_437	GSM4602670	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	R
+POS_438	GSM4602671	Nasopharyngeal Swab	Homo sapiens	pos	Unknown	Unknown	not collected	R
+NEG_001	GSM4602672	Nasopharyngeal Swab	Homo sapiens	neg	N/A	26	F	R
+NEG_002	GSM4602673	Nasopharyngeal Swab	Homo sapiens	neg	N/A	29	F	R
+NEG_003	GSM4602674	Nasopharyngeal Swab	Homo sapiens	neg	N/A	47	M	R
+NEG_004	GSM4602675	Nasopharyngeal Swab	Homo sapiens	neg	N/A	66	M	R
+NEG_005	GSM4602676	Nasopharyngeal Swab	Homo sapiens	neg	N/A	51	M	R
+NEG_006	GSM4602677	Nasopharyngeal Swab	Homo sapiens	neg	N/A	45	M	R
+NEG_007	GSM4602678	Nasopharyngeal Swab	Homo sapiens	neg	N/A	13	M	R
+NEG_008	GSM4602679	Nasopharyngeal Swab	Homo sapiens	neg	N/A	12	M	R
+NEG_009	GSM4602680	Nasopharyngeal Swab	Homo sapiens	neg	N/A	35	F	R
+NEG_010	GSM4602681	Nasopharyngeal Swab	Homo sapiens	neg	N/A	64	M	R
+NEG_011	GSM4602682	Nasopharyngeal Swab	Homo sapiens	neg	N/A	23	F	R
+NEG_012	GSM4602683	Nasopharyngeal Swab	Homo sapiens	neg	N/A	60	M	R
+NEG_013	GSM4602684	Nasopharyngeal Swab	Homo sapiens	neg	N/A	76	F	R
+NEG_014	GSM4602685	Nasopharyngeal Swab	Homo sapiens	neg	N/A	90+	M	C
+NEG_016	GSM4602686	Nasopharyngeal Swab	Homo sapiens	neg	N/A	29	F	U
+NEG_018	GSM4602687	Nasopharyngeal Swab	Homo sapiens	neg	N/A	65	F	S
+NEG_019	GSM4602688	Nasopharyngeal Swab	Homo sapiens	neg	N/A	22	F	S
+NEG_020	GSM4602689	Nasopharyngeal Swab	Homo sapiens	neg	N/A	30	F	S
+NEG_021	GSM4602690	Nasopharyngeal Swab	Homo sapiens	neg	N/A	79	M	S
+NEG_022	GSM4602691	Nasopharyngeal Swab	Homo sapiens	neg	N/A	22	F	S
+NEG_023	GSM4602692	Nasopharyngeal Swab	Homo sapiens	neg	N/A	63	F	S
+NEG_024	GSM4602693	Nasopharyngeal Swab	Homo sapiens	neg	N/A	74	F	S
+NEG_025	GSM4602694	Nasopharyngeal Swab	Homo sapiens	neg	N/A	38	F	S
+NEG_026	GSM4602695	Nasopharyngeal Swab	Homo sapiens	neg	N/A	45	F	S
+NEG_027	GSM4602696	Nasopharyngeal Swab	Homo sapiens	neg	N/A	51	M	T
+NEG_028	GSM4602697	Nasopharyngeal Swab	Homo sapiens	neg	N/A	55	M	T
+NEG_030	GSM4602698	Nasopharyngeal Swab	Homo sapiens	neg	N/A	23	F	T
+NEG_031	GSM4602699	Nasopharyngeal Swab	Homo sapiens	neg	N/A	52	F	U
+NEG_032	GSM4602700	Nasopharyngeal Swab	Homo sapiens	neg	N/A	71	F	U
+NEG_035	GSM4602701	Nasopharyngeal Swab	Homo sapiens	neg	N/A	66	F	U
+NEG_036	GSM4602702	Nasopharyngeal Swab	Homo sapiens	neg	N/A	40	F	U
+NEG_037	GSM4602703	Nasopharyngeal Swab	Homo sapiens	neg	N/A	22	F	U
+NEG_038	GSM4602704	Nasopharyngeal Swab	Homo sapiens	neg	N/A	63	F	U
+NEG_039	GSM4602705	Nasopharyngeal Swab	Homo sapiens	neg	N/A	66	F	U
+NEG_040	GSM4602706	Nasopharyngeal Swab	Homo sapiens	neg	N/A	30	M	U
+NEG_042	GSM4602707	Nasopharyngeal Swab	Homo sapiens	neg	N/A	55	M	U
+NEG_043	GSM4602708	Nasopharyngeal Swab	Homo sapiens	neg	N/A	72	M	U
+NEG_046	GSM4602709	Nasopharyngeal Swab	Homo sapiens	neg	N/A	44	M	S
+NEG_047	GSM4602710	Nasopharyngeal Swab	Homo sapiens	neg	N/A	52	F	S
+NEG_048	GSM4602711	Nasopharyngeal Swab	Homo sapiens	neg	N/A	43	M	U
+NEG_049	GSM4602712	Nasopharyngeal Swab	Homo sapiens	neg	N/A	54	M	U
+NEG_050	GSM4602713	Nasopharyngeal Swab	Homo sapiens	neg	N/A	54	M	U
+NEG_051	GSM4602714	Nasopharyngeal Swab	Homo sapiens	neg	N/A	30	F	S
+NEG_052	GSM4602715	Nasopharyngeal Swab	Homo sapiens	neg	N/A	20	F	S
+NEG_054	GSM4602716	Nasopharyngeal Swab	Homo sapiens	neg	N/A	24	F	S
+NEG_055	GSM4602717	Nasopharyngeal Swab	Homo sapiens	neg	N/A	41	F	S
+NEG_056	GSM4602718	Nasopharyngeal Swab	Homo sapiens	neg	N/A	39	F	S
+NEG_057	GSM4602719	Nasopharyngeal Swab	Homo sapiens	neg	N/A	46	M	S
+NEG_058	GSM4602720	Nasopharyngeal Swab	Homo sapiens	neg	N/A	47	M	S
+NEG_059	GSM4602721	Nasopharyngeal Swab	Homo sapiens	neg	N/A	41	F	S
+NEG_060	GSM4602722	Nasopharyngeal Swab	Homo sapiens	neg	N/A	22	M	S
+NEG_062	GSM4602723	Nasopharyngeal Swab	Homo sapiens	neg	N/A	59	M	U
+NEG_063	GSM4602724	Nasopharyngeal Swab	Homo sapiens	neg	N/A	49	F	U
+NEG_065	GSM4602725	Nasopharyngeal Swab	Homo sapiens	neg	N/A	75	M	R

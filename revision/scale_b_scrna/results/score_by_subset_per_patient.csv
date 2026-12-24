@@ -1,0 +1,13 @@
+sample_id,group,is_neut,mean,min,max,cells
+S2646,NA,neutrophil,0.0662,0.0314,0.0964,771
+S2646,NA,other,-0.0539,-0.0946,-0.0226,1207
+S2706,Weaned,neutrophil,0.0942,0.0475,0.1554,65
+S2706,Weaned,other,-0.046,-0.0741,-0.0047,447
+S2708,Weaned,neutrophil,0.6119,0.4825,0.6777,11
+S2708,Weaned,other,-0.051,-0.0693,-0.0318,6836
+S2753,NonWeaned,neutrophil,0.0738,0.0362,0.1123,613
+S2753,NonWeaned,other,-0.0015,-0.0511,0.0681,68
+S2765,NonWeaned,neutrophil,0.1429,0.1127,0.1721,1292
+S2765,NonWeaned,other,-0.0262,-0.0699,0.0285,149
+S3116,NonWeaned,neutrophil,0.0372,0.0175,0.0544,9949
+S3116,NonWeaned,other,-0.0337,-0.0622,-0.0144,1158

@@ -1,0 +1,55 @@
+"contrast","correlation","set","direction","FDR"
+"C1","fixed","Hypoxia","Up",0.00143396595969064
+"C1","fixed","TNF-alpha Signaling via NF-kB","Up",0.0179283492791226
+"C1","fixed","IL-6/JAK/STAT3 Signaling","Up",0.0384842765972972
+"C1","fixed","Inflammatory Response","Up",0.294498872928188
+"C1","fixed","Glycolysis","Up",0.0688921713143399
+"C1","fixed","Interferon Alpha Response","Down",0.0613765819211431
+"C1","fixed","Interferon Gamma Response","Down",0.113148957509044
+"C1","estimated","Hypoxia","Up",0.595889275125679
+"C1","estimated","TNF-alpha Signaling via NF-kB","Up",0.595889275125679
+"C1","estimated","IL-6/JAK/STAT3 Signaling","Up",0.595889275125679
+"C1","estimated","Inflammatory Response","Up",0.883819493307421
+"C1","estimated","Glycolysis","Up",0.595889275125679
+"C1","estimated","Interferon Alpha Response","Down",0.883819493307421
+"C1","estimated","Interferon Gamma Response","Down",0.883819493307421
+"C1","fixed","Hypoxia without shared","Up",0.0179283492791226
+"C1","estimated","Hypoxia without shared","Up",0.478396105203692
+"C1","fixed","Shared genes only","Up",0.0023794041142883
+"C1","estimated","Shared genes only","Up",0.595889275125679
+"C2","fixed","Hypoxia","Up",0.00438951501068833
+"C2","fixed","TNF-alpha Signaling via NF-kB","Up",6.06497749117803e-06
+"C2","fixed","IL-6/JAK/STAT3 Signaling","Up",7.32846534635988e-06
+"C2","fixed","Inflammatory Response","Up",0.00283758768178747
+"C2","fixed","Glycolysis","Up",0.589530837729137
+"C2","fixed","Interferon Alpha Response","Up",0.00117483481018294
+"C2","fixed","Interferon Gamma Response","Up",0.00438951501068833
+"C2","estimated","Hypoxia","Up",0.651779338443242
+"C2","estimated","TNF-alpha Signaling via NF-kB","Up",0.651779338443242
+"C2","estimated","IL-6/JAK/STAT3 Signaling","Up",0.651779338443242
+"C2","estimated","Inflammatory Response","Up",0.651779338443242
+"C2","estimated","Glycolysis","Up",0.79453116969417
+"C2","estimated","Interferon Alpha Response","Up",0.79453116969417
+"C2","estimated","Interferon Gamma Response","Up",0.79453116969417
+"C2","fixed","Hypoxia without shared","Up",0.0569003379429481
+"C2","estimated","Hypoxia without shared","Up",0.651779338443242
+"C2","fixed","Shared genes only","Up",0.000119418734020033
+"C2","estimated","Shared genes only","Up",0.651779338443242
+"C3","fixed","Hypoxia","Up",0.00664029654327713
+"C3","fixed","TNF-alpha Signaling via NF-kB","Up",0.000444156959530189
+"C3","fixed","IL-6/JAK/STAT3 Signaling","Up",8.73922987778306e-05
+"C3","fixed","Inflammatory Response","Up",0.00664029654327713
+"C3","fixed","Glycolysis","Up",0.156627582933214
+"C3","fixed","Interferon Alpha Response","Up",0.029042444300965
+"C3","fixed","Interferon Gamma Response","Up",0.0988896970984089
+"C3","estimated","Hypoxia","Up",0.668447565148682
+"C3","estimated","TNF-alpha Signaling via NF-kB","Up",0.668447565148682
+"C3","estimated","IL-6/JAK/STAT3 Signaling","Up",0.668447565148682
+"C3","estimated","Inflammatory Response","Up",0.668447565148682
+"C3","estimated","Glycolysis","Up",0.668447565148682
+"C3","estimated","Interferon Alpha Response","Up",0.756155255997045
+"C3","estimated","Interferon Gamma Response","Up",0.759274217264015
+"C3","fixed","Hypoxia without shared","Up",0.0999015213141944
+"C3","estimated","Hypoxia without shared","Up",0.668447565148682
+"C3","fixed","Shared genes only","Up",9.92258774095652e-06
+"C3","estimated","Shared genes only","Up",0.668447565148682

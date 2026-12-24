@@ -1,0 +1,28 @@
+{
+ "ARI_A_vs_B": 0.7286380182700447,
+ "unmatched": {
+  "seed": 0,
+  "mode": "unmatched",
+  "n_cells": 25773,
+  "raw": 0.11136311518128342,
+  "n_clusters": 7,
+  "std_equal": 0.03203328298888725,
+  "std_pooled": -0.04927598995805814,
+  "std_weaned": 0.013962463676687539,
+  "std_nonweaned": -0.08260895002391752,
+  "clusters_with_both": 7,
+  "clusters_nw_higher": 5,
+  "solid_clusters": [],
+  "n_solid_clusters": 0,
+  "lopo_S2706_raw": 0.11833453264820634,
+  "lopo_S2706_std_pooled": -0.1828936206621498,
+  "lopo_S2708_raw": 0.04994327365309973,
+  "lopo_S2708_std_pooled": -0.043713524283941846,
+  "lopo_S2753_raw": 0.11000516022104438,
+  "lopo_S2753_std_pooled": -0.047878555464365015,
+  "lopo_S2765_raw": 0.09818233163316731,
+  "lopo_S2765_std_pooled": -0.0631164843530297,
+  "lopo_S3116_raw": 0.1642641731842739,
+  "lopo_S3116_std_pooled": 0.010277271105697731
+ }
+}

@@ -1,0 +1,7 @@
+library,our_sample,authors,ours,shared,authors_only,ours_only,our_gene_floor,authors_only_below_floor_pct,med_genes_shared,med_genes_authors_only,shared_neut_pct,ours_only_nonneut_pct,ours_only_neut
+sample1,S2646,6051,3007,1745,4306,1262,196,100.0,223.0,131.0,96.4,94.0,76
+sample2,S2706,2729,801,261,2468,540,197,100.0,208.0,111.0,63.6,83.5,89
+sample3,S2708,2111,7057,962,1149,6095,198,100.0,470.5,105.0,4.0,99.8,11
+sample4,S2753,5510,1163,1019,4491,144,196,99.9,228.0,134.0,98.2,36.8,91
+sample5,S2765,7394,2325,2083,5311,242,195,99.8,230.0,133.0,98.7,55.8,107
+sample7,S3116,8713,11420,8593,120,2827,197,100.0,297.0,181.0,97.8,36.4,1798

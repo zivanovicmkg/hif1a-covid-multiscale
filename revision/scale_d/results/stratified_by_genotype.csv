@@ -1,0 +1,7 @@
+SNP,genotype,n,events,11pred_leaky,11pred_infold,age_SpO2_infold
+rs11549465,CC,78,27,0.821,0.822,0.785
+rs11549465,CT/TT,11,1,0.9,0.9,0.6
+rs11549465,no genotype,4,2,NA,NA,NA
+rs41508050,CC,66,22,0.854,0.852,0.858
+rs41508050,CT/TT,11,2,0.889,0.889,0.722
+rs41508050,no genotype,16,6,NA,NA,NA
